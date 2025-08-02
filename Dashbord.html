@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes vibrate {
+            0% { transform: translateX(0); }
+            20% { transform: translateX(-2px); }
+            40% { transform: translateX(2px); }
+            60% { transform: translateX(-2px); }
+            80% { transform: translateX(2px); }
+            100% { transform: translateX(0); }
+        }
+
+        .vibrate-on-hover:hover {
+            animation: vibrate 0.3s linear;
+        }
+  </style>
+</head>
+<body class="px-[30px] py-[30px] rounded-lg bg-gray-50 w-full h-full font-[Poppins]">
+    <div class=" p-4 bg-white rounded-lg shadow-md">
+        <div class="flex gap-2 mb-4">
+            <div class=" w-[250px] shadow-md py-8 flex flex-col items-center justify-center gap-[20px] bg-blue-100 rounded-3xl bg-gradient-to-t from-indigo-500 to-purple-500">
+                <i class="fa-solid fa-user-graduate text-white p-[20px] shadow-lg rounded-lg text-[50px] bg-[#7848c8]"></i>
+
+                <div class="flex flex-col gap-[40px] items-center mt-4">
+                    <div class="text-[10px]">
+                        <div class="flex items-center gap-2 py-4 text-white text-[16px] cursor-pointer hover:text-[#c9aff1] transition duration-300">
+                            <i class="fa-solid fa-border-all"></i>
+                            <h1 class="">Dashboard</h1>
+                        </div>
+                        <div class="flex items-center gap-2 py-4 text-[#c9aff1] text-[16px] cursor-pointer hover:text-white transition duration-300">
+                            <i class="fa-solid fa-money-bills"></i>
+                            <h1 class="">Payment Info</h1>
+                        </div>
+                        <div class="flex items-center gap-2 py-4 text-[#c9aff1] text-[16px] cursor-pointer hover:text-white transition duration-300">
+                            <i class="fa-solid fa-pen-to-square"></i>
+                            <h1 class="">Register</h1>
+                        </div>
+                        <div class="flex items-center gap-2 py-4 text-[#c9aff1] text-[16px] cursor-pointer hover:text-white transition duration-300">
+                            <i class="fa-solid fa-book"></i>
+                            <h1 class="">Course</h1>
+                        </div>
+                        <div class="flex items-center gap-2 py-4 text-[#c9aff1] text-[16px] cursor-pointer hover:text-white transition duration-300">
+                            <i class="fa-solid fa-file-excel"></i>
+                            <h1 class="">Drop Semester</h1>
+                        </div>
+                        <div class="flex items-center gap-2 py-4 text-[#c9aff1] text-[16px] cursor-pointer hover:text-white transition duration-300">
+                            <i class="fa-solid fa-square-poll-horizontal"></i>
+                            <h1 class="">Result</h1>
+                        </div>
+                        <div class="flex items-center gap-2 py-4 text-[#c9aff1] text-[16px] cursor-pointer hover:text-white transition duration-300">
+                            <i class="fa-solid fa-envelope"></i>
+                            <h1 class="">Notice</h1>
+                        </div>
+                        <div class="flex items-center gap-2 py-4 text-[#c9aff1] text-[16px] cursor-pointer hover:text-white transition duration-300">
+                            <i class="fa-solid fa-calendar-days"></i>
+                            <h1 class="">Schedule</h1>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 py-4 text-[#c9aff1] text-[16px] cursor-pointer hover:text-white transition duration-300">
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                        <h1 class="">Logout</h1>
+                    </div>
+                </div>
+
+            </div>
+            <div class="flex-1 ps-8 relative">
+                <div class="flex items-center justify-between gap-[80px] mb-4">
+                    <div>
+                        <input type="text" placeholder="Search..." class="w-[500px] p-2 shadow-md rounded-full border border-[#eee] focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                    </div>
+                    <div class="w-[300px] flex items-center justify-between">
+                        <div class="flex items-center gap-4">
+                            <img src="./Sajjad.jpg" alt="Sajjad" class="w-10 h-10 rounded-full">
+                            <div class="mt-[30px]">
+                                <h1 class="font-bold">Sajjad Ansari</h1>
+                                <p class="text-[10px]">Web Developer</p>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-bell text-[25px] vibrate-on-hover cursor-pointer"></i>
+                    </div>
+                </div>
+
+                <div class="absolute left-20 w-[93%] h-[200px] bg-white rounded-2xl shadow-md flex items-center justify-between bg-gradient-to-r from-indigo-500 to-purple-500 px-8">
+                    <div class="flex flex-col justify-between h-full py-[20px]">
+                        <p class="text-[#c9aff1] text-[20px]">August 2, 2025</p>
+                        <div class="">
+                            <h1 class="text-white text-[30px] font-bold">Welcome Back, Sajjad!</h1>
+                            <p class="text-[#c9aff1] text-[20px]">Always stay updated in your student portal</p>
+                        </div>
+                    </div>
+                    <img src="./banner.png" alt="banner image" class="cover w-[400px] h-[200px]">
+                </div>
+
+                <div class="mt-[200px] flex items-start gap-8">
+                    <div class="w-[76%]">
+                        <div class="flex flex-col justify-between mt-[40px]">
+                            <p class="text-lg font-bold">Finance</p>
+                            <div class="grid grid-cols-3 gap-8 mt-0">
+                                <div class="bg-white p-4 rounded-2xl border border-[#eee] shadow-md flex flex-col items-center gap-4">
+                                    <i class="fa-solid fa-coins text-[#925fe2] text-[40px]"></i>
+                                    <div class="flex flex-col items-center">
+                                        <h1 class="text-lg font-bold">$ 10,000</h1>
+                                        <p class="text-[#c9aff1]">Total Payable</p>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-4 rounded-2xl border border-[#eee] shadow-md flex flex-col items-center gap-4">
+                                    <i class="fa-solid fa-wallet text-[#925fe2] text-[40px]"></i>
+                                    <div class="flex flex-col items-center">
+                                        <h1 class="text-lg font-bold">$ 5,000</h1>
+                                        <p class="text-[#c9aff1]">Total Paid</p>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-4 rounded-2xl border border-[#eee] shadow-md flex flex-col items-center gap-4">
+                                    <i class="fa-solid fa-chart-simple text-[#925fe2] text-[40px]"></i>
+                                    <div class="flex flex-col items-center">
+                                        <h1 class="text-lg font-bold">$ 3,000</h1>
+                                        <p class="text-[#c9aff1]">Other</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class=" justify-between mt-[40px]">
+                            <h1 class="text-lg font-bold">Enrolled Courses</h1>
+                            <div class="flex flex-row items-center justify-between gap-4">
+                                <div class="p-4 rounded-2xl bg-[#dfcff7] border border-[#eee] shadow-md flex items-center justify-between gap-2">
+                                    <div class="flex flex-col items-center justify-between gap-[30px]">
+                                        <h1 class="font-bold text-[21.5px]">Object oriented programming</h1>
+                                        <button class="bg-[#925fe2] text-white px-[30px] py-[8px] rounded-full hover:bg-[#7a4bbd]">View</button>
+                                    </div>
+                                    <i class="fa-solid fa-laptop text-[80px] text-[#925fe2]"></i>
+                                </div>
+                                <div class="p-2 rounded-2xl bg-[#dfcff7] border border-[#eee] shadow-md flex items-center justify-between gap-2">
+                                    <div class="flex flex-col items-center justify-between gap-[30px]">
+                                        <h1 class="font-bold text-[24px] py-1">Fundamental of Computer Programming</h1>
+                                        <button class="bg-[#925fe2] text-white px-[30px] py-[8px] rounded-full hover:bg-[#7a4bbd]">View</button>
+                                    </div>
+                                    <i class="fa-solid fa-chart-bar p-[20px] mt-4 text-[80px] text-[#925fe2]"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-[24%]">
+                        <div class="flex flex-col justify-between mt-[40px]">
+                            <div>
+                                <h1 class="text-lg font-bold">Course instructors</h1>
+                                <div class="flex items-center gap-10 mt-4">
+                                    <img src="./Sajjad.jpg" alt="Sajjad" class="w-[60px] h-[60px] rounded-full">
+                                    <img src="./Sajjad.jpg" alt="Sajjad" class="w-[60px] h-[60px] rounded-full">
+                                    <img src="./Sajjad.jpg" alt="Sajjad" class="w-[60px] h-[60px] rounded-full">
+                                </div>
+                                <div class="flex items-center justify-between mt-4">
+                                    <h1 class="text-lg font-bold">Daily notice</h1>
+                                    <p class="text-[#c9aff1] font-bold">See all</p>
+                                </div>
+                            </div>
+                            <div class="bg-white rounded-2xl border border-[#eee] mt-1 shadow-md">
+                                <div class="px-4 py-2">
+                                    <h1 class="font-bold">Prelim payment due</h1>
+                                    <p>Sorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                    <p class="text-[#c9aff1] cursor-pointer hover:text-[#925fe2]">See more</p>
+                                </div>
+                                <div class="px-4 py-1">
+                                    <h1 class="font-bold">Exam schedule</h1>
+                                    <p>Norem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.</p>
+                                    <p class="text-[#c9aff1] cursor-pointer hover:text-[#925fe2]">See more</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
